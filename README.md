@@ -1,8 +1,21 @@
-> **Note:** Source code is kept private. This README is adapted from the project repository to share the problem, features, and tech stack. For a live demo or technical walkthrough, reach out via [LinkedIn](https://www.linkedin.com/in/muhammad-rafi-fatihul-ihsan-mrfi/) or email `rafifatihulihsanm@gmail.com`.
+> **Note:** Source code is kept private. Below is the project overview adapted from its repository (with original badges, icons, and previews). For a demo or technical walkthrough, contact me on [LinkedIn](https://www.linkedin.com/in/muhammad-rafi-fatihul-ihsan-mrfi/) or `rafifatihulihsanm@gmail.com`.
+
+<p>
+  <img src="https://img.shields.io/badge/React%20Native-Expo%2054-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/State-Zustand-443E38?style=flat-square" alt="Zustand" />
+  <img src="https://img.shields.io/badge/Backup-Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets" />
+</p>
+
+## Preview
+
+| Kasir / POS | Riwayat / Transaksi | Laporan |
+| :---: | :---: | :---: |
+| <img src="assets/senja_kopi_ui_1.jpeg" width="230" alt="Senja Kopi UI 1" /> | <img src="assets/senja_kopi_ui_2.jpeg" width="230" alt="Senja Kopi UI 2" /> | <img src="assets/senja_kopi_ui_3.jpeg" width="230" alt="Senja Kopi UI 3" /> |
 
 # Senja Kopi ☕
 
-Aplikasi kasir & manajemen menu untuk brand kopi **Senja Kopi** - prototipe single-user untuk owner yang mengelola menu dan melayani transaksi langsung dari HP.
+Aplikasi kasir & manajemen menu untuk brand kopi **Senja Kopi**  -  prototipe single-user untuk owner yang mengelola menu dan melayani transaksi langsung dari HP.
 
 ## Fitur
 
