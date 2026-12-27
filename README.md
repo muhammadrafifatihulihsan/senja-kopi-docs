@@ -1,4 +1,4 @@
-> **Note:** Source code is kept private. Below is the project overview adapted from its repository (with original badges, icons, and previews). For a demo or technical walkthrough, contact me on [LinkedIn](https://www.linkedin.com/in/muhammad-rafi-fatihul-ihsan-mrfi/) or `rafifatihulihsanm@gmail.com`.
+> **Note:** Source code is kept private. Below is the project overview adapted from its repository (with original badges, icons, and previews). For a demo or technical walkthrough, contact me on [LinkedIn](https://www.linkedin.com/in/rafifatihulihsan/) or `rafifatihulihsanm@gmail.com`.
 
 <p>
   <img src="https://img.shields.io/badge/React%20Native-Expo%2054-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
